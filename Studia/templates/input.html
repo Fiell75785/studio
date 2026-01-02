@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Ввод текста</title>
+<link rel="stylesheet" href="/static/style.css">
+<script src="/static/ws.js"></script>
+</head>
+<body>
+
+<div class="nav">
+    <a class="active">➕ Ввод</a>
+    <a href="/output">🎬 Эфир</a>
+</div>
+
+<div class="input-wrapper">
+    <textarea id="inputText" placeholder="Введите текст..."></textarea>
+    <button onclick="add()">Сохранить</button>
+</div>
+
+<div class="grid" id="grid"></div>
+
+<script>
+const MODE = "input";  // режим для ws.js
+</script>
+</body>
+</html>
